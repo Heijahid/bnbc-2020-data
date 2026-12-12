@@ -1,0 +1,46 @@
+{
+ "meta": {
+  "table": "6.2.16",
+  "title": "Site dependent soil factor and parameters defining the elastic response spectrum",
+  "source": "Bangladesh National Building Code (BNBC) 2020, Part 6, Chapter 2",
+  "gazette_page": 3197,
+  "verification": "checked against the page image"
+ },
+ "rows": [
+  {
+   "site_class": "SA",
+   "s": 1.0,
+   "tb": 0.15,
+   "tc": 0.4,
+   "td": 2.0
+  },
+  {
+   "site_class": "SB",
+   "s": 1.2,
+   "tb": 0.15,
+   "tc": 0.5,
+   "td": 2.0
+  },
+  {
+   "site_class": "SC",
+   "s": 1.15,
+   "tb": 0.2,
+   "tc": 0.6,
+   "td": 2.0
+  },
+  {
+   "site_class": "SD",
+   "s": 1.35,
+   "tb": 0.2,
+   "tc": 0.8,
+   "td": 2.0
+  },
+  {
+   "site_class": "SE",
+   "s": 1.4,
+   "tb": 0.15,
+   "tc": 0.5,
+   "td": 2.0
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "meta": {
+  "table": "6.2.14",
+  "title": "Description of seismic zones",
+  "source": "Bangladesh National Building Code (BNBC) 2020, Part 6, Chapter 2",
+  "gazette_page": 3196,
+  "verification": "checked against the page image"
+ },
+ "rows": [
+  {
+   "zone": 1,
+   "z": 0.12,
+   "intensity": "Low",
+   "locations": "Southwestern part including Barisal, Khulna, Jessore, Rajshahi"
+  },
+  {
+   "zone": 2,
+   "z": 0.2,
+   "intensity": "Moderate",
+   "locations": "Lower Central and Northwestern part including Noakhali, Dhaka, Pabna, Dinajpur, as well as Southwestern corner including Sundarbans"
+  },
+  {
+   "zone": 3,
+   "z": 0.28,
+   "intensity": "Severe",
+   "locations": "Upper Central and Northwestern part including Brahmanbaria, Sirajganj, Rangpur"
+  },
+  {
+   "zone": 4,
+   "z": 0.36,
+   "intensity": "Very Severe",
+   "locations": "Northeastern part including Sylhet, Mymensingh, Kurigram"
+  }
+ ]
+}

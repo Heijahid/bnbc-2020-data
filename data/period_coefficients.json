@@ -1,0 +1,35 @@
+{
+ "meta": {
+  "table": "6.2.20",
+  "title": "Values of coefficients Ct and m to estimate approximate period T = Ct * hn^m (Eq. 6.2.38)",
+  "source": "Bangladesh National Building Code (BNBC) 2020, Part 6, Chapter 2",
+  "gazette_page": 3209,
+  "verification": "extracted from the PDF text layer; values agree with the standard ASCE 7 coefficients"
+ },
+ "rows": [
+  {
+   "id": "concrete_mrf",
+   "structure_type": "Concrete moment-resisting frames",
+   "ct": 0.0466,
+   "m": 0.9
+  },
+  {
+   "id": "steel_mrf",
+   "structure_type": "Steel moment-resisting frames",
+   "ct": 0.0724,
+   "m": 0.8
+  },
+  {
+   "id": "steel_ebf",
+   "structure_type": "Eccentrically braced steel frame",
+   "ct": 0.0731,
+   "m": 0.75
+  },
+  {
+   "id": "other",
+   "structure_type": "All other structural systems",
+   "ct": 0.0488,
+   "m": 0.75
+  }
+ ]
+}

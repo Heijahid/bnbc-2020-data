@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "table": "6.2.17",
+  "title": "Importance factors for buildings and structures for earthquake design",
+  "source": "Bangladesh National Building Code (BNBC) 2020, Part 6, Chapter 2",
+  "gazette_page": 3197,
+  "verification": "checked against the page image"
+ },
+ "rows": [
+  {
+   "occupancy_category": "I",
+   "i": 1.0
+  },
+  {
+   "occupancy_category": "II",
+   "i": 1.0
+  },
+  {
+   "occupancy_category": "III",
+   "i": 1.25
+  },
+  {
+   "occupancy_category": "IV",
+   "i": 1.5
+  }
+ ]
+}

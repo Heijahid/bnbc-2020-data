@@ -1,0 +1,376 @@
+{
+ "meta": {
+  "table": "6.2.19",
+  "title": "Response reduction factor R, system overstrength factor, deflection amplification factor Cd and height limitations",
+  "source": "Bangladesh National Building Code (BNBC) 2020, Part 6, Chapter 2",
+  "gazette_page": 3202,
+  "verification": "checked against the page image",
+  "notes": "Height limit in metres per seismic design category; NL = no height restriction, NP = not permitted. Page 3202-3205."
+ },
+ "rows": [
+  {
+   "group": "A. Bearing wall systems (no frame)",
+   "system": "Special reinforced concrete shear walls",
+   "R": 5,
+   "omega0": 2.5,
+   "cd": 5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": 50
+   },
+   "id": 0
+  },
+  {
+   "group": "A. Bearing wall systems (no frame)",
+   "system": "Ordinary reinforced concrete shear walls",
+   "R": 4,
+   "omega0": 2.5,
+   "cd": 4,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NP"
+   },
+   "id": 1
+  },
+  {
+   "group": "A. Bearing wall systems (no frame)",
+   "system": "Ordinary reinforced masonry shear walls",
+   "R": 2,
+   "omega0": 2.5,
+   "cd": 1.75,
+   "height_limit_m": {
+    "B": "NL",
+    "C": 50,
+    "D": "NP"
+   },
+   "id": 2
+  },
+  {
+   "group": "A. Bearing wall systems (no frame)",
+   "system": "Ordinary plain masonry shear walls",
+   "R": 1.5,
+   "omega0": 2.5,
+   "cd": 1.25,
+   "height_limit_m": {
+    "B": 18,
+    "C": "NP",
+    "D": "NP"
+   },
+   "id": 3
+  },
+  {
+   "group": "B. Building frame systems (with bracing or shear wall)",
+   "system": "Steel eccentrically braced frames, moment resisting connections at columns away from links",
+   "R": 8,
+   "omega0": 2,
+   "cd": 4,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": 50
+   },
+   "id": 4
+  },
+  {
+   "group": "B. Building frame systems (with bracing or shear wall)",
+   "system": "Steel eccentrically braced frames, non-moment-resisting connections at columns away from links",
+   "R": 7,
+   "omega0": 2,
+   "cd": 4,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": 50
+   },
+   "id": 5
+  },
+  {
+   "group": "B. Building frame systems (with bracing or shear wall)",
+   "system": "Special steel concentrically braced frames",
+   "R": 6,
+   "omega0": 2,
+   "cd": 5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": 50
+   },
+   "id": 6
+  },
+  {
+   "group": "B. Building frame systems (with bracing or shear wall)",
+   "system": "Ordinary steel concentrically braced frames",
+   "R": 3.25,
+   "omega0": 2,
+   "cd": 3.25,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": 11
+   },
+   "id": 7
+  },
+  {
+   "group": "B. Building frame systems (with bracing or shear wall)",
+   "system": "Special reinforced concrete shear walls",
+   "R": 6,
+   "omega0": 2.5,
+   "cd": 5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": 50
+   },
+   "id": 8
+  },
+  {
+   "group": "B. Building frame systems (with bracing or shear wall)",
+   "system": "Ordinary reinforced concrete shear walls",
+   "R": 5,
+   "omega0": 2.5,
+   "cd": 4.25,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NP"
+   },
+   "id": 9
+  },
+  {
+   "group": "B. Building frame systems (with bracing or shear wall)",
+   "system": "Ordinary reinforced masonry shear walls",
+   "R": 2,
+   "omega0": 2.5,
+   "cd": 2,
+   "height_limit_m": {
+    "B": "NL",
+    "C": 50,
+    "D": "NP"
+   },
+   "id": 10
+  },
+  {
+   "group": "B. Building frame systems (with bracing or shear wall)",
+   "system": "Ordinary plain masonry shear walls",
+   "R": 1.5,
+   "omega0": 2.5,
+   "cd": 1.25,
+   "height_limit_m": {
+    "B": 18,
+    "C": "NP",
+    "D": "NP"
+   },
+   "id": 11
+  },
+  {
+   "group": "C. Moment resisting frame systems (no shear wall)",
+   "system": "Special steel moment frames",
+   "R": 8,
+   "omega0": 3,
+   "cd": 5.5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NL"
+   },
+   "id": 12
+  },
+  {
+   "group": "C. Moment resisting frame systems (no shear wall)",
+   "system": "Intermediate steel moment frames",
+   "R": 4.5,
+   "omega0": 3,
+   "cd": 4,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": 35
+   },
+   "id": 13
+  },
+  {
+   "group": "C. Moment resisting frame systems (no shear wall)",
+   "system": "Ordinary steel moment frames",
+   "R": 3.5,
+   "omega0": 3,
+   "cd": 3,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NP"
+   },
+   "id": 14
+  },
+  {
+   "group": "C. Moment resisting frame systems (no shear wall)",
+   "system": "Special reinforced concrete moment frames",
+   "R": 8,
+   "omega0": 3,
+   "cd": 5.5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NL"
+   },
+   "id": 15
+  },
+  {
+   "group": "C. Moment resisting frame systems (no shear wall)",
+   "system": "Intermediate reinforced concrete moment frames",
+   "R": 5,
+   "omega0": 3,
+   "cd": 4.5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NP"
+   },
+   "id": 16
+  },
+  {
+   "group": "C. Moment resisting frame systems (no shear wall)",
+   "system": "Ordinary reinforced concrete moment frames",
+   "R": 3,
+   "omega0": 3,
+   "cd": 2.5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NP",
+    "D": "NP"
+   },
+   "id": 17
+  },
+  {
+   "group": "D. Dual systems: special moment frames capable of resisting at least 25% of prescribed seismic forces (with bracing or shear wall)",
+   "system": "Steel eccentrically braced frames",
+   "R": 8,
+   "omega0": 2.5,
+   "cd": 4,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NL"
+   },
+   "id": 18
+  },
+  {
+   "group": "D. Dual systems: special moment frames capable of resisting at least 25% of prescribed seismic forces (with bracing or shear wall)",
+   "system": "Special steel concentrically braced frames",
+   "R": 7,
+   "omega0": 2.5,
+   "cd": 5.5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NL"
+   },
+   "id": 19
+  },
+  {
+   "group": "D. Dual systems: special moment frames capable of resisting at least 25% of prescribed seismic forces (with bracing or shear wall)",
+   "system": "Special reinforced concrete shear walls",
+   "R": 7,
+   "omega0": 2.5,
+   "cd": 5.5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NL"
+   },
+   "id": 20
+  },
+  {
+   "group": "D. Dual systems: special moment frames capable of resisting at least 25% of prescribed seismic forces (with bracing or shear wall)",
+   "system": "Ordinary reinforced concrete shear walls",
+   "R": 6,
+   "omega0": 2.5,
+   "cd": 5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NP"
+   },
+   "id": 21
+  },
+  {
+   "group": "E. Dual systems: intermediate moment frames capable of resisting at least 25% of prescribed seismic forces (with bracing or shear wall)",
+   "system": "Special steel concentrically braced frames",
+   "R": 6,
+   "omega0": 2.5,
+   "cd": 5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": 11
+   },
+   "id": 22
+  },
+  {
+   "group": "E. Dual systems: intermediate moment frames capable of resisting at least 25% of prescribed seismic forces (with bracing or shear wall)",
+   "system": "Special reinforced concrete shear walls",
+   "R": 6.5,
+   "omega0": 2.5,
+   "cd": 5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": 50
+   },
+   "id": 23
+  },
+  {
+   "group": "E. Dual systems: intermediate moment frames capable of resisting at least 25% of prescribed seismic forces (with bracing or shear wall)",
+   "system": "Ordinary reinforced masonry shear walls",
+   "R": 3,
+   "omega0": 3,
+   "cd": 3,
+   "height_limit_m": {
+    "B": "NL",
+    "C": 50,
+    "D": "NP"
+   },
+   "id": 24
+  },
+  {
+   "group": "E. Dual systems: intermediate moment frames capable of resisting at least 25% of prescribed seismic forces (with bracing or shear wall)",
+   "system": "Ordinary reinforced concrete shear walls",
+   "R": 5.5,
+   "omega0": 2.5,
+   "cd": 4.5,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NP"
+   },
+   "id": 25
+  },
+  {
+   "group": "F. Dual shear wall-frame system",
+   "system": "Ordinary reinforced concrete moment frames and ordinary reinforced concrete shear walls",
+   "R": 4.5,
+   "omega0": 2.5,
+   "cd": 4,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NP",
+    "D": "NP"
+   },
+   "id": 26
+  },
+  {
+   "group": "G. Steel systems not specifically detailed for seismic resistance",
+   "system": "Steel systems not specifically detailed for seismic resistance",
+   "R": 3,
+   "omega0": 3,
+   "cd": 3,
+   "height_limit_m": {
+    "B": "NL",
+    "C": "NL",
+    "D": "NP"
+   },
+   "id": 27
+  }
+ ]
+}

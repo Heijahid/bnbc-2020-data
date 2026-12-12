@@ -1,0 +1,777 @@
+{
+ "meta": {
+  "table": "6.2.3",
+  "title": "Minimum uniformly distributed and concentrated live loads (notes paraphrased)",
+  "source": "Bangladesh National Building Code (BNBC) 2020, Part 6, Chapter 2",
+  "gazette_page": "3114-3119",
+  "verification": "extracted from the PDF text layer; pages 3117 checked against the page image",
+  "notes": {
+   "a": "Table loads assume the average weight of equipment, machinery, raw materials and products on the floor is below the tabulated value. If it is higher, use the actual maximum probable weight.",
+   "b": "Garage floors: use the table uniform load or a concentrated load. Passenger-vehicle garages (up to nine passengers): 13.35 kN on a 114 mm x 114 mm jack footprint. Mechanical parking without slab or deck, passenger cars only: 10 kN per wheel.",
+   "c": "Garages for trucks and buses: design by an approved method with truck and bus loadings.",
+   "d": "Applies to non-mobile double-faced library stacks with unit height up to 2290 mm, shelf depth up to 300 mm per face, and aisles of at least 900 mm.",
+   "e": "Subject to live load reduction per Sec 2.3.13.",
+   "f": "Applies to a maximum floor height of 3.5 m. For greater floor height increase the loads proportionally.",
+   "g": "Add horizontal swaying forces per row of seats: 0.350 kN per metre parallel to the rows and 0.15 kN per metre perpendicular to the rows (need not act together).",
+   "h": "Where reduced below 1.0 kN/m2 under Sec 2.3.14.1 for continuous members, apply the reduced load to adjacent or alternate spans, whichever is worse.",
+   "i": "Roofs for other special purposes: design for appropriate loads approved by the authority having jurisdiction.",
+   "j": "Other uniform loads from an approved truck-loading method must also be considered where appropriate.",
+   "k": "The concentrated wheel load acts on a 114 mm x 114 mm jack footprint.",
+   "l": "Minimum concentrated load on stair treads (on an area of 2,580 mm2) is 1.33 kN.",
+   "*": "Industrial loadings vary. Light, medium and heavy are minimums; check actual loads and design for them if they are higher."
+  },
+  "general_note": "Concentrated loads act on 300 mm x 300 mm unless stated. Sec 2.3.13 allows live load reduction."
+ },
+ "rows": [
+  {
+   "group": "Access floor systems",
+   "use": "Office use",
+   "uniform_kn_m2": 2.4,
+   "concentrated_kn": 9.0,
+   "notes": [],
+   "see": "",
+   "id": 0
+  },
+  {
+   "group": "Access floor systems",
+   "use": "Computer use",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": 9.0,
+   "notes": [],
+   "see": "",
+   "id": 1
+  },
+  {
+   "group": "Armories and drill rooms",
+   "use": "Armories and drill rooms",
+   "uniform_kn_m2": 7.2,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 2
+  },
+  {
+   "group": "Assembly areas and theaters",
+   "use": "Fixed seats (fastened to floor)",
+   "uniform_kn_m2": 2.9,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 3
+  },
+  {
+   "group": "Assembly areas and theaters",
+   "use": "Lobbies",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 4
+  },
+  {
+   "group": "Assembly areas and theaters",
+   "use": "Movable seats",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 5
+  },
+  {
+   "group": "Assembly areas and theaters",
+   "use": "Platforms (assembly)",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 6
+  },
+  {
+   "group": "Assembly areas and theaters",
+   "use": "Stage floors",
+   "uniform_kn_m2": 7.2,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 7
+  },
+  {
+   "group": "Balconies (exterior)",
+   "use": "Balconies (exterior)",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 8
+  },
+  {
+   "group": "Balconies (exterior)",
+   "use": "On one- and two-family residences only, not exceeding 19.3 m2",
+   "uniform_kn_m2": 2.9,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 9
+  },
+  {
+   "group": "Bowling alleys, poolrooms and similar recreational areas",
+   "use": "Bowling alleys, poolrooms and similar recreational areas",
+   "uniform_kn_m2": 3.6,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 10
+  },
+  {
+   "group": "Catwalks",
+   "use": "Catwalks for maintenance access",
+   "uniform_kn_m2": 2.0,
+   "concentrated_kn": 1.33,
+   "notes": [],
+   "see": "",
+   "id": 11
+  },
+  {
+   "group": "Corridors",
+   "use": "First floor",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 12
+  },
+  {
+   "group": "Corridors",
+   "use": "Other floors",
+   "uniform_kn_m2": null,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "Same as the occupancy served, except as indicated elsewhere in the table",
+   "id": 13
+  },
+  {
+   "group": "Dance halls and ballrooms",
+   "use": "Dance halls and ballrooms",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 14
+  },
+  {
+   "group": "Decks",
+   "use": "Decks (patio and roof)",
+   "uniform_kn_m2": null,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "Same as the area served, or for the type of occupancy accommodated",
+   "id": 15
+  },
+  {
+   "group": "Dining rooms and restaurants",
+   "use": "Dining rooms and restaurants",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 16
+  },
+  {
+   "group": "Elevator machine room",
+   "use": "Elevator machine room grating (on an area of 2,580 mm2)",
+   "uniform_kn_m2": null,
+   "concentrated_kn": 1.33,
+   "notes": [],
+   "see": "",
+   "id": 17
+  },
+  {
+   "group": "Light floor plate",
+   "use": "Finish light floor plate construction (on an area of 645 mm2)",
+   "uniform_kn_m2": null,
+   "concentrated_kn": 0.9,
+   "notes": [],
+   "see": "",
+   "id": 18
+  },
+  {
+   "group": "Fire escapes",
+   "use": "Fire escapes",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 19
+  },
+  {
+   "group": "Fire escapes",
+   "use": "On single-family dwellings only",
+   "uniform_kn_m2": 2.0,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 20
+  },
+  {
+   "group": "Fixed ladders",
+   "use": "Fixed ladders",
+   "uniform_kn_m2": null,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "See Sec 2.3.11",
+   "id": 21
+  },
+  {
+   "group": "Garages",
+   "use": "Garages (passenger vehicles only), trucks and buses",
+   "uniform_kn_m2": 2.0,
+   "concentrated_kn": null,
+   "notes": [
+    "b",
+    "c"
+   ],
+   "see": "",
+   "id": 22
+  },
+  {
+   "group": "Grandstands",
+   "use": "Grandstands",
+   "uniform_kn_m2": null,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "See Stadiums and arenas, Bleachers",
+   "id": 23
+  },
+  {
+   "group": "Gymnasiums",
+   "use": "Gymnasiums: main floors and balconies",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 24
+  },
+  {
+   "group": "Handrails",
+   "use": "Handrails, guardrails and grab bars",
+   "uniform_kn_m2": null,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "See Sec 2.3.11",
+   "id": 25
+  },
+  {
+   "group": "Hospitals",
+   "use": "Operating rooms, laboratories",
+   "uniform_kn_m2": 2.9,
+   "concentrated_kn": 4.5,
+   "notes": [],
+   "see": "",
+   "id": 26
+  },
+  {
+   "group": "Hospitals",
+   "use": "Patient rooms",
+   "uniform_kn_m2": 2.0,
+   "concentrated_kn": 4.5,
+   "notes": [],
+   "see": "",
+   "id": 27
+  },
+  {
+   "group": "Hospitals",
+   "use": "Corridors above first floor",
+   "uniform_kn_m2": 3.8,
+   "concentrated_kn": 4.5,
+   "notes": [],
+   "see": "",
+   "id": 28
+  },
+  {
+   "group": "Hotels",
+   "use": "Hotels",
+   "uniform_kn_m2": null,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "See Residential",
+   "id": 29
+  },
+  {
+   "group": "Libraries",
+   "use": "Reading rooms",
+   "uniform_kn_m2": 2.9,
+   "concentrated_kn": 4.5,
+   "notes": [],
+   "see": "",
+   "id": 30
+  },
+  {
+   "group": "Libraries",
+   "use": "Stack rooms",
+   "uniform_kn_m2": 7.2,
+   "concentrated_kn": 4.5,
+   "notes": [
+    "d"
+   ],
+   "see": "",
+   "id": 31
+  },
+  {
+   "group": "Libraries",
+   "use": "Corridors above first floor",
+   "uniform_kn_m2": 3.8,
+   "concentrated_kn": 4.5,
+   "notes": [],
+   "see": "",
+   "id": 32
+  },
+  {
+   "group": "Manufacturing",
+   "use": "Light",
+   "uniform_kn_m2": 4.0,
+   "concentrated_kn": 6.0,
+   "notes": [
+    "*"
+   ],
+   "see": "",
+   "id": 33
+  },
+  {
+   "group": "Manufacturing",
+   "use": "Medium",
+   "uniform_kn_m2": 6.0,
+   "concentrated_kn": 9.0,
+   "notes": [
+    "*"
+   ],
+   "see": "",
+   "id": 34
+  },
+  {
+   "group": "Manufacturing",
+   "use": "Heavy",
+   "uniform_kn_m2": 12.0,
+   "concentrated_kn": 13.4,
+   "notes": [
+    "*"
+   ],
+   "see": "",
+   "id": 35
+  },
+  {
+   "group": "Manufacturing",
+   "use": "Garments manufacturing floor except stacking or storage area",
+   "uniform_kn_m2": 4.0,
+   "concentrated_kn": null,
+   "notes": [
+    "e"
+   ],
+   "see": "",
+   "id": 36
+  },
+  {
+   "group": "Manufacturing",
+   "use": "Stacking or storage area of garments manufacturing industry",
+   "uniform_kn_m2": 6.0,
+   "concentrated_kn": 10.0,
+   "notes": [
+    "f"
+   ],
+   "see": "",
+   "id": 37
+  },
+  {
+   "group": "Marquees",
+   "use": "Marquees",
+   "uniform_kn_m2": 3.6,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 38
+  },
+  {
+   "group": "Office buildings",
+   "use": "Lobbies and first-floor corridors",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": 9.0,
+   "notes": [],
+   "see": "",
+   "id": 39
+  },
+  {
+   "group": "Office buildings",
+   "use": "Offices",
+   "uniform_kn_m2": 2.4,
+   "concentrated_kn": 9.0,
+   "notes": [],
+   "see": "",
+   "id": 40
+  },
+  {
+   "group": "Office buildings",
+   "use": "Corridors above first floor",
+   "uniform_kn_m2": 3.8,
+   "concentrated_kn": 9.0,
+   "notes": [],
+   "see": "",
+   "id": 41
+  },
+  {
+   "group": "Office buildings",
+   "use": "File and computer rooms",
+   "uniform_kn_m2": null,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "Design for heavier loads based on anticipated occupancy",
+   "id": 42
+  },
+  {
+   "group": "Penal institutions",
+   "use": "Cell blocks",
+   "uniform_kn_m2": 2.0,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 43
+  },
+  {
+   "group": "Penal institutions",
+   "use": "Corridors",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 44
+  },
+  {
+   "group": "Residential: dwellings (one- and two-family)",
+   "use": "Uninhabitable attics without storage",
+   "uniform_kn_m2": 0.5,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 45
+  },
+  {
+   "group": "Residential: dwellings (one- and two-family)",
+   "use": "Uninhabitable attics with storage",
+   "uniform_kn_m2": 1.0,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 46
+  },
+  {
+   "group": "Residential: dwellings (one- and two-family)",
+   "use": "Habitable attics and sleeping areas",
+   "uniform_kn_m2": 1.5,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 47
+  },
+  {
+   "group": "Residential: dwellings (one- and two-family)",
+   "use": "All other areas except stairs and balconies",
+   "uniform_kn_m2": 2.0,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 48
+  },
+  {
+   "group": "Residential: hotels and multifamily houses",
+   "use": "Private rooms and corridors serving them",
+   "uniform_kn_m2": 2.0,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 49
+  },
+  {
+   "group": "Residential: hotels and multifamily houses",
+   "use": "Public rooms and corridors serving them",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 50
+  },
+  {
+   "group": "Reviewing stands",
+   "use": "Reviewing stands, grandstands and bleachers",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [
+    "g"
+   ],
+   "see": "",
+   "id": 51
+  },
+  {
+   "group": "Roofs",
+   "use": "Ordinary flat roof",
+   "uniform_kn_m2": 1.0,
+   "concentrated_kn": null,
+   "notes": [
+    "h"
+   ],
+   "see": "",
+   "id": 52
+  },
+  {
+   "group": "Roofs",
+   "use": "Pitched and curved roofs",
+   "uniform_kn_m2": null,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "See Table 6.2.4",
+   "id": 53
+  },
+  {
+   "group": "Roofs",
+   "use": "Roofs used for promenade purposes",
+   "uniform_kn_m2": 2.9,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 54
+  },
+  {
+   "group": "Roofs",
+   "use": "Roofs used for roof gardens or assembly purposes",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 55
+  },
+  {
+   "group": "Roofs",
+   "use": "Roofs used for other special purposes",
+   "uniform_kn_m2": null,
+   "concentrated_kn": null,
+   "notes": [
+    "i"
+   ],
+   "see": "See note i",
+   "id": 56
+  },
+  {
+   "group": "Roofs",
+   "use": "Awnings and canopies: fabric on a lightweight rigid skeleton (nonreducible)",
+   "uniform_kn_m2": 0.24,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 57
+  },
+  {
+   "group": "Roofs",
+   "use": "Awnings and canopies: all other construction",
+   "uniform_kn_m2": 1.0,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 58
+  },
+  {
+   "group": "Roofs",
+   "use": "Primary roof members exposed to a work floor: single panel point of lower chord of roof trusses, or any point along primary members supporting roofs over manufacturing, storage warehouses and repair garages",
+   "uniform_kn_m2": null,
+   "concentrated_kn": 9.0,
+   "notes": [],
+   "see": "",
+   "id": 59
+  },
+  {
+   "group": "Roofs",
+   "use": "Primary roof members exposed to a work floor: all other occupancies",
+   "uniform_kn_m2": null,
+   "concentrated_kn": 1.33,
+   "notes": [],
+   "see": "",
+   "id": 60
+  },
+  {
+   "group": "Roofs",
+   "use": "All roof surfaces subject to maintenance workers",
+   "uniform_kn_m2": null,
+   "concentrated_kn": 1.33,
+   "notes": [],
+   "see": "",
+   "id": 61
+  },
+  {
+   "group": "Schools",
+   "use": "Classrooms",
+   "uniform_kn_m2": 2.0,
+   "concentrated_kn": 4.5,
+   "notes": [],
+   "see": "",
+   "id": 62
+  },
+  {
+   "group": "Schools",
+   "use": "Corridors above first floor",
+   "uniform_kn_m2": 3.8,
+   "concentrated_kn": 4.5,
+   "notes": [],
+   "see": "",
+   "id": 63
+  },
+  {
+   "group": "Schools",
+   "use": "First-floor corridors",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": 4.5,
+   "notes": [],
+   "see": "",
+   "id": 64
+  },
+  {
+   "group": "Scuttles",
+   "use": "Scuttles, skylight ribs and accessible ceilings",
+   "uniform_kn_m2": null,
+   "concentrated_kn": 0.9,
+   "notes": [],
+   "see": "",
+   "id": 65
+  },
+  {
+   "group": "Sidewalks",
+   "use": "Sidewalks, vehicular driveways and yards subject to trucking",
+   "uniform_kn_m2": 12.0,
+   "concentrated_kn": 35.6,
+   "notes": [
+    "j",
+    "k"
+   ],
+   "see": "",
+   "id": 66
+  },
+  {
+   "group": "Stadiums and arenas",
+   "use": "Bleachers",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [
+    "g"
+   ],
+   "see": "",
+   "id": 67
+  },
+  {
+   "group": "Stadiums and arenas",
+   "use": "Fixed seats (fastened to floor)",
+   "uniform_kn_m2": 2.9,
+   "concentrated_kn": null,
+   "notes": [
+    "g"
+   ],
+   "see": "",
+   "id": 68
+  },
+  {
+   "group": "Stairs and exit ways",
+   "use": "Stairs and exit ways",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [
+    "l"
+   ],
+   "see": "Concentrated load: see note",
+   "id": 69
+  },
+  {
+   "group": "Stairs and exit ways",
+   "use": "One- and two-family residences only",
+   "uniform_kn_m2": 2.0,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 70
+  },
+  {
+   "group": "Storage above ceilings",
+   "use": "Storage areas above ceilings",
+   "uniform_kn_m2": 1.0,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 71
+  },
+  {
+   "group": "Storage warehouses",
+   "use": "Light",
+   "uniform_kn_m2": 6.0,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 72
+  },
+  {
+   "group": "Storage warehouses",
+   "use": "Heavy",
+   "uniform_kn_m2": 12.0,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 73
+  },
+  {
+   "group": "Stores",
+   "use": "Retail, first floor",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": 4.5,
+   "notes": [],
+   "see": "",
+   "id": 74
+  },
+  {
+   "group": "Stores",
+   "use": "Retail, upper floors",
+   "uniform_kn_m2": 3.6,
+   "concentrated_kn": 4.5,
+   "notes": [],
+   "see": "",
+   "id": 75
+  },
+  {
+   "group": "Stores",
+   "use": "Wholesale, all floors",
+   "uniform_kn_m2": 6.0,
+   "concentrated_kn": 4.5,
+   "notes": [],
+   "see": "",
+   "id": 76
+  },
+  {
+   "group": "Vehicle barriers",
+   "use": "Vehicle barriers",
+   "uniform_kn_m2": null,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "See Sec 2.3.11",
+   "id": 77
+  },
+  {
+   "group": "Walkways",
+   "use": "Walkways and elevated platforms (other than exit ways)",
+   "uniform_kn_m2": 2.9,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 78
+  },
+  {
+   "group": "Yards and terraces",
+   "use": "Yards and terraces, pedestrian",
+   "uniform_kn_m2": 4.8,
+   "concentrated_kn": null,
+   "notes": [],
+   "see": "",
+   "id": 79
+  }
+ ]
+}

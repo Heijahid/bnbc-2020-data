@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "table": "6.2.18",
+  "title": "Seismic design category of buildings",
+  "source": "Bangladesh National Building Code (BNBC) 2020, Part 6, Chapter 2",
+  "gazette_page": 3198,
+  "verification": "checked against the page image"
+ },
+ "rows": [
+  {
+   "site_class": "SA",
+   "occupancy_I_II_III": {
+    "zone1": "B",
+    "zone2": "C",
+    "zone3": "C",
+    "zone4": "D"
+   },
+   "occupancy_IV": {
+    "zone1": "C",
+    "zone2": "D",
+    "zone3": "D",
+    "zone4": "D"
+   }
+  },
+  {
+   "site_class": "SB",
+   "occupancy_I_II_III": {
+    "zone1": "B",
+    "zone2": "C",
+    "zone3": "D",
+    "zone4": "D"
+   },
+   "occupancy_IV": {
+    "zone1": "C",
+    "zone2": "D",
+    "zone3": "D",
+    "zone4": "D"
+   }
+  },
+  {
+   "site_class": "SC",
+   "occupancy_I_II_III": {
+    "zone1": "B",
+    "zone2": "C",
+    "zone3": "D",
+    "zone4": "D"
+   },
+   "occupancy_IV": {
+    "zone1": "C",
+    "zone2": "D",
+    "zone3": "D",
+    "zone4": "D"
+   }
+  },
+  {
+   "site_class": "SD",
+   "occupancy_I_II_III": {
+    "zone1": "C",
+    "zone2": "D",
+    "zone3": "D",
+    "zone4": "D"
+   },
+   "occupancy_IV": {
+    "zone1": "D",
+    "zone2": "D",
+    "zone3": "D",
+    "zone4": "D"
+   }
+  },
+  {
+   "site_class": "SE_S1_S2",
+   "occupancy_I_II_III": {
+    "zone1": "D",
+    "zone2": "D",
+    "zone3": "D",
+    "zone4": "D"
+   },
+   "occupancy_IV": {
+    "zone1": "D",
+    "zone2": "D",
+    "zone3": "D",
+    "zone4": "D"
+   }
+  }
+ ]
+}

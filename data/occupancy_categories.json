@@ -1,0 +1,27 @@
+{
+ "meta": {
+  "table": "6.1.1",
+  "title": "Occupancy category of buildings and other structures (condensed paraphrase, see the Code for the full text)",
+  "source": "Bangladesh National Building Code (BNBC) 2020, Part 6, Chapter 1",
+  "gazette_page": "3061-3062",
+  "verification": "paraphrased from the text layer"
+ },
+ "rows": [
+  {
+   "category": "I",
+   "summary": "Low hazard to human life if they fail: agricultural facilities, certain temporary facilities, minor storage facilities."
+  },
+  {
+   "category": "II",
+   "summary": "All buildings and structures not listed in categories I, III and IV."
+  },
+  {
+   "category": "III",
+   "summary": "Substantial hazard to life if they fail: more than 300 people congregating in one area; day care for more than 150; elementary/secondary school for more than 250; college or adult education for more than 500; healthcare with 50 or more resident patients but no surgery or emergency treatment; jails and detention facilities. Also facilities with big economic or disruption impact (power generating stations, water treatment, sewage treatment, telecommunication centres) and facilities holding enough toxic or explosive substances to endanger the public."
+  },
+  {
+   "category": "IV",
+   "summary": "Essential facilities: hospitals with surgery or emergency treatment; fire, rescue, ambulance and police stations; designated emergency shelters and operation centres; power stations and utilities needed in an emergency; aviation control towers; water storage and pump structures for fire suppression; critical national defence buildings; and structures with highly toxic substances above a threshold set by the authority."
+  }
+ ]
+}

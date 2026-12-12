@@ -1,0 +1,31 @@
+{
+ "meta": {
+  "table": "6.2.9",
+  "title": "Importance factor I (wind loads)",
+  "source": "Bangladesh National Building Code (BNBC) 2020, Part 6, Chapter 2",
+  "gazette_page": 3182,
+  "verification": "extracted from the PDF text layer"
+ },
+ "rows": [
+  {
+   "occupancy_category": "I",
+   "non_cyclone_or_cyclone_38_44": 0.87,
+   "cyclone_v_gt_44": 0.77
+  },
+  {
+   "occupancy_category": "II",
+   "non_cyclone_or_cyclone_38_44": 1.0,
+   "cyclone_v_gt_44": 1.0
+  },
+  {
+   "occupancy_category": "III",
+   "non_cyclone_or_cyclone_38_44": 1.15,
+   "cyclone_v_gt_44": 1.15
+  },
+  {
+   "occupancy_category": "IV",
+   "non_cyclone_or_cyclone_38_44": 1.15,
+   "cyclone_v_gt_44": 1.15
+  }
+ ]
+}

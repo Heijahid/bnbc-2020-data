@@ -1,0 +1,341 @@
+{
+ "meta": {
+  "table": "6.2.15",
+  "title": "Seismic zone coefficient Z for some important towns of Bangladesh",
+  "source": "Bangladesh National Building Code (BNBC) 2020, Part 6, Chapter 2",
+  "gazette_page": 3196,
+  "verification": "extracted from the PDF text layer and read against the page image"
+ },
+ "rows": [
+  {
+   "town": "Bagerhat",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Bandarban",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Barguna",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Barisal",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Bhola",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Bogra",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Brahmanbaria",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Chandpur",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Chapainababganj",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Chittagong",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Chuadanga",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Comilla",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Cox's Bazar",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Dhaka",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Dinajpur",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Faridpur",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Feni",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Gaibandha",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Gazipur",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Gopalganj",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Habiganj",
+   "z": 0.36,
+   "zone": 4
+  },
+  {
+   "town": "Jaipurhat",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Jamalpur",
+   "z": 0.36,
+   "zone": 4
+  },
+  {
+   "town": "Jessore",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Jhalokati",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Jhenaidah",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Khagrachari",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Khulna",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Kishoreganj",
+   "z": 0.36,
+   "zone": 4
+  },
+  {
+   "town": "Kurigram",
+   "z": 0.36,
+   "zone": 4
+  },
+  {
+   "town": "Kushtia",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Lakshmipur",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Lalmanirhat",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Madaripur",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Magura",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Manikganj",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Maulvibazar",
+   "z": 0.36,
+   "zone": 4
+  },
+  {
+   "town": "Meherpur",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Mongla",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Munshiganj",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Mymensingh",
+   "z": 0.36,
+   "zone": 4
+  },
+  {
+   "town": "Naogaon",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Narail",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Narayanganj",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Narsingdi",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Natore",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Netrakona",
+   "z": 0.36,
+   "zone": 4
+  },
+  {
+   "town": "Nilphamari",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Noakhali",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Pabna",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Panchagarh",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Patuakhali",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Pirojpur",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Rajbari",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Rajshahi",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Rangamati",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Rangpur",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Satkhira",
+   "z": 0.12,
+   "zone": 1
+  },
+  {
+   "town": "Shariatpur",
+   "z": 0.2,
+   "zone": 2
+  },
+  {
+   "town": "Sherpur",
+   "z": 0.36,
+   "zone": 4
+  },
+  {
+   "town": "Sirajganj",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Srimangal",
+   "z": 0.36,
+   "zone": 4
+  },
+  {
+   "town": "Sunamganj",
+   "z": 0.36,
+   "zone": 4
+  },
+  {
+   "town": "Sylhet",
+   "z": 0.36,
+   "zone": 4
+  },
+  {
+   "town": "Tangail",
+   "z": 0.28,
+   "zone": 3
+  },
+  {
+   "town": "Thakurgaon",
+   "z": 0.2,
+   "zone": 2
+  }
+ ]
+}

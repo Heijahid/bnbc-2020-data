@@ -1,0 +1,307 @@
+{
+ "meta": {
+  "table": "6.2.8",
+  "title": "Basic wind speeds V (3-second gust at 10 m, m/s) for selected locations in Bangladesh",
+  "source": "Bangladesh National Building Code (BNBC) 2020, Part 6, Chapter 2",
+  "gazette_page": 3181,
+  "verification": "extracted from the PDF text layer and read against the page image"
+ },
+ "rows": [
+  {
+   "location": "Angarpota",
+   "v_ms": 47.8
+  },
+  {
+   "location": "Bagerhat",
+   "v_ms": 77.5
+  },
+  {
+   "location": "Bandarban",
+   "v_ms": 62.5
+  },
+  {
+   "location": "Barguna",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Barisal",
+   "v_ms": 78.7
+  },
+  {
+   "location": "Bhola",
+   "v_ms": 69.5
+  },
+  {
+   "location": "Bogra",
+   "v_ms": 61.9
+  },
+  {
+   "location": "Brahmanbaria",
+   "v_ms": 56.7
+  },
+  {
+   "location": "Chandpur",
+   "v_ms": 50.6
+  },
+  {
+   "location": "Chapai Nawabganj",
+   "v_ms": 41.4
+  },
+  {
+   "location": "Chittagong",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Chuadanga",
+   "v_ms": 61.9
+  },
+  {
+   "location": "Comilla",
+   "v_ms": 61.4
+  },
+  {
+   "location": "Cox's Bazar",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Dahagram",
+   "v_ms": 47.8
+  },
+  {
+   "location": "Dhaka",
+   "v_ms": 65.7
+  },
+  {
+   "location": "Dinajpur",
+   "v_ms": 41.4
+  },
+  {
+   "location": "Faridpur",
+   "v_ms": 63.1
+  },
+  {
+   "location": "Feni",
+   "v_ms": 64.1
+  },
+  {
+   "location": "Gaibandha",
+   "v_ms": 65.6
+  },
+  {
+   "location": "Gazipur",
+   "v_ms": 66.5
+  },
+  {
+   "location": "Gopalganj",
+   "v_ms": 74.5
+  },
+  {
+   "location": "Habiganj",
+   "v_ms": 54.2
+  },
+  {
+   "location": "Hatiya",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Ishurdi",
+   "v_ms": 69.5
+  },
+  {
+   "location": "Jamalpur",
+   "v_ms": 56.7
+  },
+  {
+   "location": "Jessore",
+   "v_ms": 64.1
+  },
+  {
+   "location": "Jhalakati",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Jhenaidah",
+   "v_ms": 65.0
+  },
+  {
+   "location": "Joypurhat",
+   "v_ms": 56.7
+  },
+  {
+   "location": "Khagrachhari",
+   "v_ms": 56.7
+  },
+  {
+   "location": "Khulna",
+   "v_ms": 73.3
+  },
+  {
+   "location": "Kishoreganj",
+   "v_ms": 64.7
+  },
+  {
+   "location": "Kurigram",
+   "v_ms": 65.6
+  },
+  {
+   "location": "Kushtia",
+   "v_ms": 66.9
+  },
+  {
+   "location": "Kutubdia",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Lakshmipur",
+   "v_ms": 51.2
+  },
+  {
+   "location": "Lalmonirhat",
+   "v_ms": 63.7
+  },
+  {
+   "location": "Madaripur",
+   "v_ms": 68.1
+  },
+  {
+   "location": "Magura",
+   "v_ms": 65.0
+  },
+  {
+   "location": "Maheshkhali",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Manikganj",
+   "v_ms": 58.2
+  },
+  {
+   "location": "Meherpur",
+   "v_ms": 58.2
+  },
+  {
+   "location": "Moulvibazar",
+   "v_ms": 53.0
+  },
+  {
+   "location": "Munshiganj",
+   "v_ms": 57.1
+  },
+  {
+   "location": "Mymensingh",
+   "v_ms": 67.4
+  },
+  {
+   "location": "Naogaon",
+   "v_ms": 55.2
+  },
+  {
+   "location": "Narail",
+   "v_ms": 68.6
+  },
+  {
+   "location": "Narayanganj",
+   "v_ms": 61.1
+  },
+  {
+   "location": "Narsinghdi",
+   "v_ms": 59.7
+  },
+  {
+   "location": "Natore",
+   "v_ms": 61.9
+  },
+  {
+   "location": "Netrokona",
+   "v_ms": 65.6
+  },
+  {
+   "location": "Nilphamari",
+   "v_ms": 44.7
+  },
+  {
+   "location": "Noakhali",
+   "v_ms": 57.1
+  },
+  {
+   "location": "Pabna",
+   "v_ms": 63.1
+  },
+  {
+   "location": "Panchagarh",
+   "v_ms": 41.4
+  },
+  {
+   "location": "Patuakhali",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Pirojpur",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Rajbari",
+   "v_ms": 59.1
+  },
+  {
+   "location": "Rajshahi",
+   "v_ms": 49.2
+  },
+  {
+   "location": "Rangamati",
+   "v_ms": 56.7
+  },
+  {
+   "location": "Rangpur",
+   "v_ms": 65.3
+  },
+  {
+   "location": "Sandwip",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Satkhira",
+   "v_ms": 57.6
+  },
+  {
+   "location": "Shariatpur",
+   "v_ms": 61.9
+  },
+  {
+   "location": "Sherpur",
+   "v_ms": 62.5
+  },
+  {
+   "location": "Sirajganj",
+   "v_ms": 50.6
+  },
+  {
+   "location": "Srimangal",
+   "v_ms": 50.6
+  },
+  {
+   "location": "St. Martin's Island",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Sunamganj",
+   "v_ms": 61.1
+  },
+  {
+   "location": "Sylhet",
+   "v_ms": 61.1
+  },
+  {
+   "location": "Tangail",
+   "v_ms": 50.6
+  },
+  {
+   "location": "Teknaf",
+   "v_ms": 80.0
+  },
+  {
+   "location": "Thakurgaon",
+   "v_ms": 41.4
+  }
+ ]
+}
